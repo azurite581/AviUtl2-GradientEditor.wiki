@@ -15,6 +15,7 @@
 - [グラデーションエディター](https://github.com/azurite581/AviUtl2-GradientEditor/wiki/グラデーションエディター)
 - [プリセット](https://github.com/azurite581/AviUtl2-GradientEditor/wiki/プリセット)
 - [履歴](https://github.com/azurite581/AviUtl2-GradientEditor/wiki/履歴)
+- [設定](https://github.com/azurite581/AviUtl2-GradientEditor/wiki/設定)
 
 #### スクリプト
 
